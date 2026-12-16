@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-labelledby="title">
+  <title id="title">Ljubomir Sinadinovski, software engineer</title>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#070f1d"/><stop offset="1" stop-color="#102c3d"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#5ef2d6" stop-opacity="0"/><stop offset=".44" stop-color="#5ef2d6"/><stop offset="1" stop-color="#739aff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#9ba9c2" opacity=".23"/>
+    </pattern>
+    <path id="wave" d="M510 166 C675 166 684 -116 810 42 S959 198 1050 28"/>
+    <g id="bundle">
+      <use href="#wave"/><use href="#wave" y="6"/><use href="#wave" y="12"/><use href="#wave" y="18"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        #signal { animation: travel 7s linear infinite }
+        @keyframes travel { to { stroke-dashoffset: -900 } }
+      }
+    </style>
+  </defs>
+  <rect width="1000" height="236" rx="22" fill="url(#sky)"/>
+  <rect x="570" width="416" height="236" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="1.6">
+    <use href="#bundle" opacity=".35"/>
+    <use href="#bundle" y="24" opacity=".55"/>
+    <use href="#bundle" y="48" opacity=".85"/>
+    <use href="#bundle" y="72" opacity=".6"/>
+    <use href="#bundle" y="96" opacity=".35"/>
+    <use href="#bundle" y="120" opacity=".2"/>
+    <use id="signal" href="#wave" y="54" stroke="#ffac67" stroke-dasharray="32 868" stroke-dashoffset="-324" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="46" y="70" font-size="25" font-weight="bold" fill="#5ef2d6">Hey, I'm Lj.</text>
+    <text x="43" y="135" font-size="51" font-weight="bold" letter-spacing="-1.7" fill="#edf4ff">Ljubomir Sinadinovski</text>
+    <text x="47" y="183" font-size="21" letter-spacing="4" fill="#bdcde4">SOFTWARE ENGINEER</text>
+  </g>
+</svg>

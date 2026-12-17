@@ -16,11 +16,11 @@
     </g>
     <style>
       @media (prefers-reduced-motion: no-preference) {
-        #signal { animation: travel 7s linear infinite }
+        #signal { animation: travel 6s linear infinite }
         @keyframes travel {
           0% { stroke-dashoffset: 36; opacity: 0 }
           15% { opacity: 1 }
-          100% { stroke-dashoffset: -864; opacity: 1 }
+          100% { stroke-dashoffset: -744; opacity: 1 }
         }
       }
     </style>
@@ -34,7 +34,7 @@
     <use href="#bundle" y="72" opacity=".6"/>
     <use href="#bundle" y="96" opacity=".35"/>
     <use href="#bundle" y="120" opacity=".2"/>
-    <use id="signal" href="#wave" y="54" stroke="#ffac67" stroke-dasharray="32 868" stroke-dashoffset="-324" stroke-linecap="round" stroke-width="4"/>
+    <use id="signal" href="#wave" y="54" stroke="#ffac67" stroke-dasharray="32 748" stroke-dashoffset="-324" stroke-linecap="round" stroke-width="4"/>
   </g>
   <g font-family="Helvetica Neue, Arial, sans-serif">
     <text x="46" y="70" font-size="25" font-weight="bold" fill="#5ef2d6">Hey, I'm Lj.</text>

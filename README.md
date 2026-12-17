@@ -1,4 +1,4 @@
-[![Hey, I'm Lj. Ljubomir Sinadinovski, software engineer.](./banner.svg)](https://sinadino.com/)
+[![Hey, I'm Lj. Ljubomir Sinadinovski, software engineer.](./profile-wave.svg)](https://sinadino.com/)
 
 <img align="right" src="./portrait.png" width="116" alt="Ljubomir Sinadinovski">
 

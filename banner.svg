@@ -17,7 +17,11 @@
     <style>
       @media (prefers-reduced-motion: no-preference) {
         #signal { animation: travel 7s linear infinite }
-        @keyframes travel { to { stroke-dashoffset: -900 } }
+        @keyframes travel {
+          0% { stroke-dashoffset: 36; opacity: 0 }
+          15% { opacity: 1 }
+          100% { stroke-dashoffset: -864; opacity: 1 }
+        }
       }
     </style>
   </defs>
